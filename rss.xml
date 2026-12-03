@@ -6,9 +6,16 @@
   <description>순천 학교별 내신·과목별 화상과외 학습 전략</description>
   <language>ko-kr</language>
   <atom:link href="https://suncheon.slovrest.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Thu, 03 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 09:10:00 +0900</lastBuildDate>
 
   <!-- RSS_ITEMS_START -->
+  <item>
+    <title>주암초등학교 학부모님이 묻는, 책을 읽고도 주인공 마음이 어떻게 바뀌었는지 모르는 아이</title>
+    <link>https://suncheon.slovrest.com/blog/suncheon-juam-es-jueonggong-maeum-byeonhwa-moreunda.html</link>
+    <guid>https://suncheon.slovrest.com/blog/suncheon-juam-es-jueonggong-maeum-byeonhwa-moreunda.html</guid>
+    <description>이야기를 다 읽고도 주인공 마음이 처음과 끝에 어떻게 달라졌는지 설명 못 하는 아이가 많아요. 주암초등학교 학생이 인물의 마음 변화를 따라가며 읽는 연습법을 정리했어요.</description>
+    <pubDate>Thu, 03 Dec 2026 09:10:00 +0900</pubDate>
+  </item>
   <item>
     <title>낙안초등학교 학부모님이 묻는 반대말과 비슷한 말을 자꾸 헷갈리는 아이</title>
     <link>https://suncheon.slovrest.com/blog/suncheon-nagan-es-bandaemal-biseutanmal-hekkallim.html</link>
