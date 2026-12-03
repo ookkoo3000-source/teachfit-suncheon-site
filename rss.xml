@@ -6,9 +6,16 @@
   <description>순천 학교별 내신·과목별 화상과외 학습 전략</description>
   <language>ko-kr</language>
   <atom:link href="https://suncheon.slovrest.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Wed, 02 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 09:00:00 +0900</lastBuildDate>
 
   <!-- RSS_ITEMS_START -->
+  <item>
+    <title>낙안초등학교 학부모님이 묻는 반대말과 비슷한 말을 자꾸 헷갈리는 아이</title>
+    <link>https://suncheon.slovrest.com/blog/suncheon-nagan-es-bandaemal-biseutanmal-hekkallim.html</link>
+    <guid>https://suncheon.slovrest.com/blog/suncheon-nagan-es-bandaemal-biseutanmal-hekkallim.html</guid>
+    <description>반대말을 쓰라는데 비슷한 말을 쓰거나, 낱말 관계 문제를 자주 틀리는 아이가 많아요. 낙안초등학교 학생처럼 반대말과 비슷한 말을 헷갈리는 아이가 낱말 관계를 놀이처럼 익히는 방법을 정리했어요.</description>
+    <pubDate>Thu, 03 Dec 2026 09:00:00 +0900</pubDate>
+  </item>
   <item>
     <title>좌야초등학교 학부모님이 묻는, 일기를 사실만 나열하고 느낀 점이 없는 아이</title>
     <link>https://suncheon.slovrest.com/blog/suncheon-jwaya-es-ilgi-neukkinjeom-eobda.html</link>
